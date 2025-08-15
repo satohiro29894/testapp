@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "name": "スマートフォン X1",
+    "description": "最新技術を搭載した高性能スマートフォン。カメラ性能と処理速度が向上しています。",
+    "price": 89800,
+    "category": "electronics",
+    "image": "📱",
+    "stock": 15,
+    "featured": true
+  },
+  {
+    "id": 2,
+    "name": "ワイヤレスイヤホン Pro",
+    "description": "ノイズキャンセリング機能付きの高音質ワイヤレスイヤホン。長時間バッテリー持続。",
+    "price": 19800,
+    "category": "electronics",
+    "image": "🎧",
+    "stock": 25,
+    "featured": true
+  },
+  {
+    "id": 3,
+    "name": "カジュアルTシャツ",
+    "description": "100%オーガニックコットン使用の快適なTシャツ。様々なカラーバリエーション。",
+    "price": 2980,
+    "category": "clothing",
+    "image": "👕",
+    "stock": 50,
+    "featured": false
+  },
+  {
+    "id": 4,
+    "name": "ビジネスシューズ",
+    "description": "本革使用の高級ビジネスシューズ。快適な履き心地と耐久性を兼ね備えています。",
+    "price": 15800,
+    "category": "clothing",
+    "image": "👞",
+    "stock": 20,
+    "featured": false
+  },
+  {
+    "id": 5,
+    "name": "JavaScript完全ガイド",
+    "description": "初心者から上級者まで対応したJavaScriptの完全解説書。実践的なサンプルコード付き。",
+    "price": 3800,
+    "category": "books",
+    "image": "📚",
+    "stock": 30,
+    "featured": true
+  },
+  {
+    "id": 6,
+    "name": "Web開発の教科書",
+    "description": "HTML、CSS、JavaScriptからReactまで、現代のWeb開発に必要な知識を網羅。",
+    "price": 4200,
+    "category": "books",
+    "image": "📖",
+    "stock": 40,
+    "featured": false
+  },
+  {
+    "id": 7,
+    "name": "コーヒーメーカー デラックス",
+    "description": "プロ仕様のコーヒーメーカー。豆から挽ける全自動タイプで本格的なコーヒーを楽しめます。",
+    "price": 45000,
+    "category": "home",
+    "image": "☕",
+    "stock": 10,
+    "featured": true
+  },
+  {
+    "id": 8,
+    "name": "空気清浄機 エコ",
+    "description": "省エネ設計の高性能空気清浄機。HEPA フィルター搭載で花粉やウイルスを除去。",
+    "price": 28000,
+    "category": "home",
+    "image": "🌬️",
+    "stock": 18,
+    "featured": false
+  },
+  {
+    "id": 9,
+    "name": "4Kウェブカメラ",
+    "description": "テレワークに最適な4K解像度のウェブカメラ。オートフォーカス機能付き。",
+    "price": 12800,
+    "category": "electronics",
+    "image": "📹",
+    "stock": 22,
+    "featured": false
+  },
+  {
+    "id": 10,
+    "name": "デニムジャケット",
+    "description": "ヴィンテージ風デニムジャケット。カジュアルからセミフォーマルまで対応。",
+    "price": 8900,
+    "category": "clothing",
+    "image": "🧥",
+    "stock": 35,
+    "featured": false
+  },
+  {
+    "id": 11,
+    "name": "料理レシピ集",
+    "description": "プロシェフ監修の家庭料理レシピ集。200以上のレシピと調理のコツを収録。",
+    "price": 2500,
+    "category": "books",
+    "image": "👨‍🍳",
+    "stock": 45,
+    "featured": false
+  },
+  {
+    "id": 12,
+    "name": "スマート電球セット",
+    "description": "WiFi対応のスマート電球4個セット。スマホアプリで色や明るさを自由に調整。",
+    "price": 7800,
+    "category": "home",
+    "image": "💡",
+    "stock": 28,
+    "featured": false
+  }
+]

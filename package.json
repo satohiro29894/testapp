@@ -1,0 +1,13 @@
+{
+  "name": "simple-ec-site",
+  "version": "1.0.0",
+  "description": "シンプルなECサイト",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8000"
+  },
+  "keywords": ["ec", "e-commerce", "shopping", "website"],
+  "author": "AI Assistant",
+  "license": "MIT"
+}

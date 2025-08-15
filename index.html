@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シンプルECサイト - オンラインショップ</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="container">
+            <div class="nav-brand">
+                <h1><i class="fas fa-store"></i> SimpleEC</h1>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link">ホーム</a></li>
+                    <li><a href="#products" class="nav-link">商品一覧</a></li>
+                    <li><a href="#orders" class="nav-link">注文履歴</a></li>
+                </ul>
+            </nav>
+            <div class="cart-icon" id="cartIcon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- メイン コンテンツ -->
+    <main class="main-content">
+        <!-- ホーム セクション -->
+        <section id="home" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>最高品質の商品をお届け</h2>
+                    <p>厳選された商品を特別価格でご提供いたします</p>
+                    <button class="cta-button" onclick="showSection('products')">商品を見る</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 商品一覧 セクション -->
+        <section id="products" class="products-section">
+            <div class="container">
+                <h2>商品一覧</h2>
+                
+                <!-- カテゴリフィルター -->
+                <div class="category-filter">
+                    <button class="filter-btn active" data-category="all">すべて</button>
+                    <button class="filter-btn" data-category="electronics">電子機器</button>
+                    <button class="filter-btn" data-category="clothing">衣類</button>
+                    <button class="filter-btn" data-category="books">書籍</button>
+                    <button class="filter-btn" data-category="home">ホーム</button>
+                </div>
+
+                <!-- 商品グリッド -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- 商品はJavaScriptで動的に生成 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 注文履歴 セクション -->
+        <section id="orders" class="orders-section">
+            <div class="container">
+                <h2>注文履歴</h2>
+                <div class="orders-list" id="ordersList">
+                    <!-- 注文履歴はJavaScriptで動的に生成 -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ショッピングカート モーダル -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>ショッピングカート</h3>
+                <span class="close" id="closeCart">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="cartItems">
+                    <!-- カート内容はJavaScriptで動的に生成 -->
+                </div>
+                <div class="cart-total">
+                    <h4>合計: ¥<span id="cartTotal">0</span></h4>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="clearCart">カートを空にする</button>
+                <button class="btn btn-primary" id="checkoutBtn">チェックアウト</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 商品詳細 モーダル -->
+    <div id="productModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="productModalTitle">商品詳細</h3>
+                <span class="close" id="closeProduct">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div id="productModalContent">
+                    <!-- 商品詳細はJavaScriptで動的に生成 -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- チェックアウト モーダル -->
+    <div id="checkoutModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>チェックアウト</h3>
+                <span class="close" id="closeCheckout">&times;</span>
+            </div>
+            <div class="modal-body">
+                <form id="checkoutForm">
+                    <div class="form-group">
+                        <label for="customerName">お名前</label>
+                        <input type="text" id="customerName" name="customerName" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerEmail">メールアドレス</label>
+                        <input type="email" id="customerEmail" name="customerEmail" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerPhone">電話番号</label>
+                        <input type="tel" id="customerPhone" name="customerPhone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="customerAddress">住所</label>
+                        <textarea id="customerAddress" name="customerAddress" rows="3" required></textarea>
+                    </div>
+                    <div class="order-summary">
+                        <h4>注文内容</h4>
+                        <div id="checkoutItems"></div>
+                        <div class="checkout-total">
+                            <strong>合計: ¥<span id="checkoutTotal">0</span></strong>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" id="cancelCheckout">キャンセル</button>
+                <button type="submit" class="btn btn-primary" id="placeOrder" form="checkoutForm">注文を確定</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- フッター -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 SimpleEC. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ローディング表示 -->
+    <div id="loading" class="loading">
+        <div class="loading-spinner"></div>
+    </div>
+
+    <!-- 通知表示 -->
+    <div id="notification" class="notification">
+        <span id="notificationText"></span>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
